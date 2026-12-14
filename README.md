@@ -34,16 +34,10 @@ I fixed token counting for Hugging Face embedding requests so literal strings su
 
 **Document retrieval.** I built an on-premises search service from ingestion through reranking. I paired vLLM with Qdrant and added job retries and query traces so operators could recover failed indexing jobs and inspect the passages behind an answer.
 
-## Research and publications
+## Research and patent
 
 **Computational pathology · Ongoing**  
 I compare models that predict spatial gene expression from histology slides. Before scoring predictions, I check for tissue overlap across data splits and align the spot and gene identifiers in each output.
-
-**Published · IEEE Access, 2023**  
-[Companion Animal Disease Diagnostics Based on Literal-Aware Medical Knowledge Graph Representation Learning](https://doi.org/10.1109/ACCESS.2023.3324046) · Co-author · [Open manuscript](https://arxiv.org/abs/2309.03219)
-
-**Preprint · 2023**  
-[Connector 0.5: A unified framework for graph representation learning](https://arxiv.org/abs/2304.13195) · Co-author
 
 **Granted patent · 2023**  
 Co-inventor of a context-aware recommendation system for retail kiosks. [Korean Patent 10-2511634](https://doi.org/10.8080/1020220087796)
