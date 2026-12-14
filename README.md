@@ -2,7 +2,9 @@
 
 **ML Systems Engineer · LLM inference**
 
-I work on GPU kernels and serving reliability in vLLM. I also evaluate models that predict gene expression from tissue images.
+I optimize GPU inference and fix serving bugs in vLLM. My work ranges from fusing operations into a single Triton kernel to estimating how much memory multimodal models need for CUDA Graphs. I also contribute to LiteLLM, where I’ve worked on token counting for embedding requests.
+
+In computational pathology, I study how accurately models can predict gene expression at specific locations on a tissue slide. Before comparing models, I check for overlap between training and test samples and verify that each prediction is scored against the right gene and tissue location.
 
 ## Merged contributions
 
@@ -27,11 +29,3 @@ Qwen3-ASR could send a language tag in pieces and leak part of it into a transcr
 I fixed token counting for Hugging Face embedding requests so literal strings such as `<|fim_prefix|>` no longer trigger a tokenizer error.
 
 > I submitted these PRs as `BWAAEEEK`. That account is currently suspended, so some PR pages may be unavailable. The links point to merged upstream commits, including LiteLLM’s integration commit.
-
-## Research and patent
-
-**Computational pathology · Ongoing**  
-I compare models that predict spatial gene expression from histology slides. Before scoring predictions, I check for tissue overlap across data splits and align the spot and gene identifiers in each output.
-
-**Granted patent · 2023**  
-Co-inventor of a context-aware recommendation system for retail kiosks. [Korean Patent 10-2511634](https://doi.org/10.8080/1020220087796)
