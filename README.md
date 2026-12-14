@@ -2,9 +2,9 @@
 
 **ML Systems Engineer · LLM inference**
 
-I optimize GPU inference and fix serving bugs in vLLM. My work ranges from fusing operations into a single Triton kernel to estimating how much memory multimodal models need for CUDA Graphs. I also contribute to LiteLLM, where I’ve worked on token counting for embedding requests.
+I work on GPU inference optimization and LLM serving infrastructure, contributing to open-source projects such as vLLM and LiteLLM. My contributions span Triton kernel optimization, CUDA Graph support for multimodal models, and inference runtime reliability.
 
-In computational pathology, I study how accurately models can predict gene expression at specific locations on a tissue slide. Before comparing models, I check for overlap between training and test samples and verify that each prediction is scored against the right gene and tissue location.
+My research focuses on computational pathology and spatial transcriptomics, particularly on learning the relationship between tissue morphology and spatial gene expression. I explore how histopathology foundation models, spatial representations, and multimodal learning can improve molecular prediction from histological images.
 
 ## Merged contributions
 
