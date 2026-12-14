@@ -2,7 +2,7 @@
 
 **ML Systems Engineer · LLM inference**
 
-I work on GPU kernels and serving reliability in vLLM. I also build retrieval systems for offline environments and evaluate models that predict gene expression from tissue images.
+I work on GPU kernels and serving reliability in vLLM. I also evaluate models that predict gene expression from tissue images.
 
 ## Merged contributions
 
@@ -27,12 +27,6 @@ Qwen3-ASR could send a language tag in pieces and leak part of it into a transcr
 I fixed token counting for Hugging Face embedding requests so literal strings such as `<|fim_prefix|>` no longer trigger a tokenizer error.
 
 > I submitted these PRs as `BWAAEEEK`. That account is currently suspended, so some PR pages may be unavailable. The links point to merged upstream commits, including LiteLLM’s integration commit.
-
-## Selected projects
-
-**Repository analysis.** I built a workflow that maps a codebase, generates documentation and retrieves relevant source files to answer questions about the repository. It runs in environments without external model APIs.
-
-**Document retrieval.** I built an on-premises search service from ingestion through reranking. I paired vLLM with Qdrant and added job retries and query traces so operators could recover failed indexing jobs and inspect the passages behind an answer.
 
 ## Research and patent
 
